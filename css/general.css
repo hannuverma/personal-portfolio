@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(17, 24, 39 );
+    padding-bottom: 1000px;
+    margin: 0px;
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+
+

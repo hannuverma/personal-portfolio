@@ -1,0 +1,119 @@
+.project-section{
+    display: grid;
+    color: white;
+    font-size: 70px;
+    margin-top: 800px;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 10px;
+    column-gap: 20px;
+    row-gap: 20px;
+    padding-top: 110px;
+
+}
+
+.projects{
+    padding-top: 140px;
+}
+
+.file-search-engine-terminal-left,
+.file-search-engine-terminal-middle,
+.file-search-engine-terminal-right{
+    width: 100%;
+    transition: all 0.25s;
+    height: 550px;
+    object-fit: fill;
+    border: solid;
+    border-color: white;
+}
+
+.file-search-engine-terminal-left{
+    transform-origin: center  left;
+}
+.file-search-engine-terminal-middle{
+    transform-origin: center center;
+}
+.file-search-engine-terminal-right{
+    transform-origin: center  right;
+}
+
+.file-search-engine-terminal-left:hover,
+.file-search-engine-terminal-middle:hover,
+.file-search-engine-terminal-right:hover{
+    transform: scale(1.4);
+    border-color: cyan;
+}
+
+.courses-section{
+    color: white;
+    font-size: 70px;
+    padding-top: 100px;
+}
+.progress-section{
+    color: white;
+    font-size: 70px;
+    margin-top: 800px;
+    padding-top: 100px;
+}
+
+.which-language{
+    font-size: 50px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 70px;
+    color: white;
+    padding-top: 140px;
+    margin: 0px;
+}
+.project-name{
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.project-name-text:hover,
+.project-name-text2:hover{
+    text-decoration: underline;
+    cursor: pointer;
+    text-decoration-color: cyan;
+}
+.github-link{
+    color: white;
+    text-decoration: none;
+}
+
+.description {
+  margin-right: auto;
+  margin-left: auto;
+  color: #b8c7ff;
+  font-size: 22px;
+  text-align: center;
+  line-height: 1.6;
+  max-width: 1200px;
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.05);
+
+}
+.description span {
+  color: #00e0e0;
+  font-weight: 600;
+}
+
+.web-section{
+    display: grid;
+    color: white;
+    font-size: 70px;
+    margin-top: 800px;
+    grid-template-columns: 1fr 2fr;
+    margin: 10px;
+    column-gap: 20px;
+    row-gap: 20px;
+    padding-top: 110px;
+}
